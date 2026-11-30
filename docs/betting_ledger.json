@@ -3628,10 +3628,10 @@
           "odds_used": 1.21,
           "confidence_score_pct": 77.9,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.73,
+          "profit": 0.3,
+          "final_score": "4-0"
         },
         {
           "event_id": "6a05021bdb6bab24b9bb381ffff10f0c",
@@ -3645,10 +3645,10 @@
           "odds_used": 1.32,
           "confidence_score_pct": 72.5,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.89,
+          "profit": 0.46,
+          "final_score": "28-14"
         },
         {
           "event_id": "60d0c074801985c1062795362a24200e",
@@ -3662,10 +3662,10 @@
           "odds_used": 1.32,
           "confidence_score_pct": 72.1,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.89,
+          "profit": 0.46,
+          "final_score": "26-23"
         },
         {
           "event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db",
@@ -3679,10 +3679,10 @@
           "odds_used": 1.17,
           "confidence_score_pct": 81.4,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.67,
+          "profit": 0.24,
+          "final_score": "19-9"
         },
         {
           "event_id": "81a8fee5b649a3ad5ad59e9528f2f376",
@@ -3696,10 +3696,10 @@
           "odds_used": 1.1,
           "confidence_score_pct": 87.4,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.57,
+          "profit": 0.14,
+          "final_score": "37-20"
         },
         {
           "event_id": "5ea0e3ea5944b0ad5169f21c0787b331",
@@ -3713,10 +3713,10 @@
           "odds_used": 1.36,
           "confidence_score_pct": 70.2,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.94,
+          "profit": 0.51,
+          "final_score": "12-23"
         },
         {
           "event_id": "69a1dbe9de3d3212c3a7a55be5d204ab",
@@ -3730,6 +3730,50 @@
           "odds_used": 1.31,
           "confidence_score_pct": 72.7,
           "stake": 1.42,
+          "status": "won",
+          "payout": 1.86,
+          "profit": 0.44,
+          "final_score": "17-27"
+        }
+      ],
+      "day_total_staked": 10.0,
+      "day_total_payout": 12.55,
+      "day_profit": 2.55,
+      "settled": true
+    },
+    {
+      "date": "2026-11-30",
+      "budget": 10.0,
+      "bets": [
+        {
+          "event_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+          "match": "Brooklyn Nets vs Oklahoma City Thunder",
+          "sport": "basketball_nba",
+          "home_team": "Brooklyn Nets",
+          "away_team": "Oklahoma City Thunder",
+          "commence_time_gmt": "2026-12-01T00:40:00Z",
+          "selection": "Oklahoma City Thunder",
+          "type": "Victoire extérieur",
+          "odds_used": 1.28,
+          "confidence_score_pct": 73.1,
+          "stake": 5.0,
+          "status": "pending",
+          "payout": null,
+          "profit": null,
+          "final_score": null
+        },
+        {
+          "event_id": "8d7d3f1801bfae92801ef12a01683623",
+          "match": "Milwaukee Bucks vs San Antonio Spurs",
+          "sport": "basketball_nba",
+          "home_team": "Milwaukee Bucks",
+          "away_team": "San Antonio Spurs",
+          "commence_time_gmt": "2026-12-01T01:10:00Z",
+          "selection": "San Antonio Spurs",
+          "type": "Victoire extérieur",
+          "odds_used": 1.26,
+          "confidence_score_pct": 74.5,
+          "stake": 5.0,
           "status": "pending",
           "payout": null,
           "profit": null,
