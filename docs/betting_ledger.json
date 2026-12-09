@@ -4132,16 +4132,25 @@
           "odds_used": 1.24,
           "confidence_score_pct": 78.2,
           "stake": 10.0,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 12.4,
+          "profit": 2.4,
+          "final_score": "91-109"
         }
       ],
       "day_total_staked": 10.0,
-      "day_total_payout": null,
-      "day_profit": null,
-      "settled": false
+      "day_total_payout": 12.4,
+      "day_profit": 2.4,
+      "settled": true
+    },
+    {
+      "date": "2026-12-09",
+      "budget": 10.0,
+      "bets": [],
+      "day_total_staked": 0,
+      "day_total_payout": 0.0,
+      "day_profit": 0.0,
+      "settled": true
     }
   ]
 }
