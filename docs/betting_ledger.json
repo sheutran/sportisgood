@@ -4168,10 +4168,10 @@
           "odds_used": 1.27,
           "confidence_score_pct": 75.3,
           "stake": 3.33,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "lost",
+          "payout": 0.0,
+          "profit": -3.33,
+          "final_score": "101-106"
         },
         {
           "event_id": "ab300cf206757206cdec046fb0c4c002",
@@ -4185,10 +4185,10 @@
           "odds_used": 1.22,
           "confidence_score_pct": 75.7,
           "stake": 3.33,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "lost",
+          "payout": 0.0,
+          "profit": -3.33,
+          "final_score": "109-106"
         },
         {
           "event_id": "34ff61dda661c447d568b9cfa765c26d",
@@ -4202,16 +4202,25 @@
           "odds_used": 1.24,
           "confidence_score_pct": 75.3,
           "stake": 3.34,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 4.14,
+          "profit": 0.8,
+          "final_score": "113-127"
         }
       ],
       "day_total_staked": 10.0,
-      "day_total_payout": null,
-      "day_profit": null,
-      "settled": false
+      "day_total_payout": 4.14,
+      "day_profit": -5.86,
+      "settled": true
+    },
+    {
+      "date": "2026-12-12",
+      "budget": 10.0,
+      "bets": [],
+      "day_total_staked": 0,
+      "day_total_payout": 0.0,
+      "day_profit": 0.0,
+      "settled": true
     }
   ]
 }
