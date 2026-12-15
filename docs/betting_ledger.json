@@ -4238,6 +4238,33 @@
           "odds_used": 1.24,
           "confidence_score_pct": 74.3,
           "stake": 10.0,
+          "status": "lost",
+          "payout": 0.0,
+          "profit": -10.0,
+          "final_score": "115-107"
+        }
+      ],
+      "day_total_staked": 10.0,
+      "day_total_payout": 0,
+      "day_profit": -10.0,
+      "settled": true
+    },
+    {
+      "date": "2026-12-15",
+      "budget": 10.0,
+      "bets": [
+        {
+          "event_id": "d14b3874b13c4a8222d11b881936eb0f",
+          "match": "Los Angeles Lakers vs New Orleans Pelicans",
+          "sport": "basketball_nba",
+          "home_team": "Los Angeles Lakers",
+          "away_team": "New Orleans Pelicans",
+          "commence_time_gmt": "2026-12-15T03:10:00Z",
+          "selection": "Los Angeles Lakers",
+          "type": "Victoire domicile",
+          "odds_used": 1.33,
+          "confidence_score_pct": 74.6,
+          "stake": 10.0,
           "status": "pending",
           "payout": null,
           "profit": null,
