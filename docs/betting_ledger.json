@@ -4292,10 +4292,10 @@
           "odds_used": 1.17,
           "confidence_score_pct": 83.0,
           "stake": 3.33,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 3.9,
+          "profit": 0.57,
+          "final_score": "119-114"
         },
         {
           "event_id": "17d31bfbbb6873458ab165e698b20714",
@@ -4309,10 +4309,10 @@
           "odds_used": 1.13,
           "confidence_score_pct": 81.8,
           "stake": 3.33,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 3.76,
+          "profit": 0.43,
+          "final_score": "113-102"
         },
         {
           "event_id": "7e166451c3b8a399a026860b1dd00ab6",
@@ -4326,6 +4326,50 @@
           "odds_used": 1.1,
           "confidence_score_pct": 85.5,
           "stake": 3.34,
+          "status": "won",
+          "payout": 3.67,
+          "profit": 0.33,
+          "final_score": "122-111"
+        }
+      ],
+      "day_total_staked": 10.0,
+      "day_total_payout": 11.33,
+      "day_profit": 1.33,
+      "settled": true
+    },
+    {
+      "date": "2026-12-17",
+      "budget": 10.0,
+      "bets": [
+        {
+          "event_id": "bbac99a30df5c40cf51a325fe9bc2847",
+          "match": "Philadelphia 76ers vs Dallas Mavericks",
+          "sport": "basketball_nba",
+          "home_team": "Philadelphia 76ers",
+          "away_team": "Dallas Mavericks",
+          "commence_time_gmt": "2026-12-18T00:10:00Z",
+          "selection": "Philadelphia 76ers",
+          "type": "Victoire domicile",
+          "odds_used": 1.32,
+          "confidence_score_pct": 73.9,
+          "stake": 5.0,
+          "status": "pending",
+          "payout": null,
+          "profit": null,
+          "final_score": null
+        },
+        {
+          "event_id": "790af233087803c297861901ffa271d7",
+          "match": "Los Angeles Chargers vs San Francisco 49ers",
+          "sport": "americanfootball_nfl",
+          "home_team": "Los Angeles Chargers",
+          "away_team": "San Francisco 49ers",
+          "commence_time_gmt": "2026-12-18T01:15:00Z",
+          "selection": "San Francisco 49ers",
+          "type": "Victoire extérieur",
+          "odds_used": 1.15,
+          "confidence_score_pct": 82.4,
+          "stake": 5.0,
           "status": "pending",
           "payout": null,
           "profit": null,
