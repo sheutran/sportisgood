@@ -4397,10 +4397,10 @@
           "odds_used": 1.33,
           "confidence_score_pct": 70.7,
           "stake": 2.0,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 2.66,
+          "profit": 0.66,
+          "final_score": "2-0"
         },
         {
           "event_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -4414,10 +4414,10 @@
           "odds_used": 1.28,
           "confidence_score_pct": 74.4,
           "stake": 2.0,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 2.56,
+          "profit": 0.56,
+          "final_score": "1-5"
         },
         {
           "event_id": "337a082604acb078e9485c194fca3c0f",
@@ -4431,10 +4431,10 @@
           "odds_used": 1.2,
           "confidence_score_pct": 74.5,
           "stake": 2.0,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 2.4,
+          "profit": 0.4,
+          "final_score": "117-106"
         },
         {
           "event_id": "f8d1f260b9ff6b176b16106428da0105",
@@ -4448,10 +4448,10 @@
           "odds_used": 1.15,
           "confidence_score_pct": 81.6,
           "stake": 2.0,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 2.3,
+          "profit": 0.3,
+          "final_score": "144-129"
         },
         {
           "event_id": "29e4766ce10a58ce47c86c23243d6916",
@@ -4465,6 +4465,33 @@
           "odds_used": 1.15,
           "confidence_score_pct": 81.3,
           "stake": 2.0,
+          "status": "lost",
+          "payout": 0.0,
+          "profit": -2.0,
+          "final_score": "107-111"
+        }
+      ],
+      "day_total_staked": 10.0,
+      "day_total_payout": 9.92,
+      "day_profit": -0.08,
+      "settled": true
+    },
+    {
+      "date": "2026-12-19",
+      "budget": 10.0,
+      "bets": [
+        {
+          "event_id": "071f9e0e91b0a046d4ea64ceb0634310",
+          "match": "Manchester City vs Hull City",
+          "sport": "soccer_epl",
+          "home_team": "Manchester City",
+          "away_team": "Hull City",
+          "commence_time_gmt": "2026-12-19T15:00:00Z",
+          "selection": "Manchester City",
+          "type": "Victoire domicile",
+          "odds_used": 1.21,
+          "confidence_score_pct": 78.6,
+          "stake": 10.0,
           "status": "pending",
           "payout": null,
           "profit": null,
