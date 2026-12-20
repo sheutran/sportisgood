@@ -4492,6 +4492,33 @@
           "odds_used": 1.21,
           "confidence_score_pct": 78.6,
           "stake": 10.0,
+          "status": "won",
+          "payout": 12.1,
+          "profit": 2.1,
+          "final_score": "2-1"
+        }
+      ],
+      "day_total_staked": 10.0,
+      "day_total_payout": 12.1,
+      "day_profit": 2.1,
+      "settled": true
+    },
+    {
+      "date": "2026-12-20",
+      "budget": 10.0,
+      "bets": [
+        {
+          "event_id": "e659a79df5633ddadf312a6330fbc67b",
+          "match": "Brighton and Hove Albion vs Ipswich Town",
+          "sport": "soccer_epl",
+          "home_team": "Brighton and Hove Albion",
+          "away_team": "Ipswich Town",
+          "commence_time_gmt": "2026-12-20T14:00:00Z",
+          "selection": "Brighton and Hove Albion",
+          "type": "Victoire domicile",
+          "odds_used": 1.28,
+          "confidence_score_pct": 74.5,
+          "stake": 10.0,
           "status": "pending",
           "payout": null,
           "profit": null,
