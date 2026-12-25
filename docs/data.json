@@ -1,817 +1,135 @@
 {
-  "generated_at_utc": "2026-12-24T14:33:49.679459+00:00",
+  "generated_at_utc": "2026-12-25T14:27:32.204848+00:00",
   "disclaimer": "Score de confiance heuristique base sur les cotes du marche et l'actualite recente. Ne constitue en aucun cas une garantie de gain.",
   "picks": [
     {
-      "event_id": "3a2fac303d63cd18fcbcce6b71107d7e",
-      "match": "Skye Nicolson vs Narymane Benloucif",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Skye Nicolson",
-      "away_team": "Narymane Benloucif",
-      "commence_time_gmt": "2026-12-24T18:00:00Z",
-      "nb_bookmakers": 4,
+      "event_id": "d60e7fc0690e4dff121a086395e24de4",
+      "match": "Boston Celtics vs Miami Heat",
+      "sport": "basketball_nba",
+      "country": "basketball",
+      "home_team": "Boston Celtics",
+      "away_team": "Miami Heat",
+      "commence_time_gmt": "2026-12-25T19:30:00Z",
+      "nb_bookmakers": 25,
       "best_pick": {
-        "selection": "Skye Nicolson",
+        "selection": "Boston Celtics",
         "type": "Victoire domicile",
-        "odds": 1.02,
-        "market_probability_pct": 90.3,
-        "confidence_score_pct": 84.6,
-        "news_net_signal": 1.2,
+        "odds": 1.43,
+        "market_probability_pct": 66.8,
+        "confidence_score_pct": 65.6,
+        "news_net_signal": -1.2,
         "news_nb_articles": 5,
         "news_hype_ratio_pct": 0.0,
         "news_sources": "Google News",
         "odds_detail": [
           {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "1xBet",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.01
-          },
-          {
-            "bookmaker": "Pinnacle",
-            "odds": 1.01
-          }
-        ],
-        "max_bookmaker": "BetOnline.ag",
-        "max_odds": 1.02,
-        "min_bookmaker": "Nordic Bet",
-        "min_odds": 1.01,
-        "max_ties": [
-          "BetOnline.ag",
-          "1xBet"
-        ],
-        "min_ties": [
-          "Nordic Bet",
-          "Pinnacle"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Skye Nicolson",
-          "type": "Victoire domicile",
-          "odds": 1.02,
-          "market_probability_pct": 90.3,
-          "confidence_score_pct": 84.6,
-          "news_net_signal": 1.2,
-          "news_nb_articles": 5,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.01
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.01
-            }
-          ],
-          "max_bookmaker": "BetOnline.ag",
-          "max_odds": 1.02,
-          "min_bookmaker": "Nordic Bet",
-          "min_odds": 1.01,
-          "max_ties": [
-            "BetOnline.ag",
-            "1xBet"
-          ],
-          "min_ties": [
-            "Nordic Bet",
-            "Pinnacle"
-          ]
-        },
-        {
-          "selection": "Narymane Benloucif",
-          "type": "Victoire extérieur",
-          "odds": 17.47,
-          "market_probability_pct": 5.3,
-          "confidence_score_pct": 6.0,
-          "news_net_signal": 1.2,
-          "news_nb_articles": 5,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 21.0
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 19.37
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 17.0
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 12.5
-            }
-          ],
-          "max_bookmaker": "Nordic Bet",
-          "max_odds": 21.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 12.5,
-          "max_ties": [
-            "Nordic Bet"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 21.0,
-          "market_probability_pct": 4.4,
-          "confidence_score_pct": 4.1,
-          "news_net_signal": 0,
-          "news_nb_articles": 10,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 21.0
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 21.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 21.0,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        }
-      ],
-      "h2h_favorite": "Skye Nicolson",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "6914e677c9623de5f645ee3a3f7b13b4",
-      "match": "Jahmal Harvey vs Craig Morgan",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Jahmal Harvey",
-      "away_team": "Craig Morgan",
-      "commence_time_gmt": "2026-12-24T19:10:00Z",
-      "nb_bookmakers": 5,
-      "best_pick": {
-        "selection": "Jahmal Harvey",
-        "type": "Victoire domicile",
-        "odds": 1.01,
-        "market_probability_pct": 91.8,
-        "confidence_score_pct": 83.8,
-        "news_net_signal": -3.0,
-        "news_nb_articles": 2,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "1xBet",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.01
-          },
-          {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.01
-          },
-          {
-            "bookmaker": "BetAnything",
-            "odds": 1.01
-          },
-          {
-            "bookmaker": "Pinnacle",
-            "odds": 1.01
-          }
-        ],
-        "max_bookmaker": "1xBet",
-        "max_odds": 1.02,
-        "min_bookmaker": "BetOnline.ag",
-        "min_odds": 1.01,
-        "max_ties": [
-          "1xBet"
-        ],
-        "min_ties": [
-          "BetOnline.ag",
-          "Nordic Bet",
-          "BetAnything",
-          "Pinnacle"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Jahmal Harvey",
-          "type": "Victoire domicile",
-          "odds": 1.01,
-          "market_probability_pct": 91.8,
-          "confidence_score_pct": 83.8,
-          "news_net_signal": -3.0,
-          "news_nb_articles": 2,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.01
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.01
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 1.01
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.01
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 1.02,
-          "min_bookmaker": "BetOnline.ag",
-          "min_odds": 1.01,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "BetOnline.ag",
-            "Nordic Bet",
-            "BetAnything",
-            "Pinnacle"
-          ]
-        },
-        {
-          "selection": "Craig Morgan",
-          "type": "Victoire extérieur",
-          "odds": 16.89,
-          "market_probability_pct": 5.5,
-          "confidence_score_pct": 5.2,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 1,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "BetAnything",
-              "odds": 21.0
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 19.37
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 19.0
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 13.0
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 12.1
-            }
-          ],
-          "max_bookmaker": "BetAnything",
-          "max_odds": 21.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 12.1,
-          "max_ties": [
-            "BetAnything"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 33.0,
-          "market_probability_pct": 2.8,
-          "confidence_score_pct": 2.6,
-          "news_net_signal": 0,
-          "news_nb_articles": 3,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 33.0
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 33.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 33.0,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        }
-      ],
-      "h2h_favorite": "Jahmal Harvey",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "ed773ca48cdaf5eb9fbc569c4e2ed647",
-      "match": "Tammara Thibeault vs Melinda Watpool",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Tammara Thibeault",
-      "away_team": "Melinda Watpool",
-      "commence_time_gmt": "2026-12-24T19:45:00Z",
-      "nb_bookmakers": 6,
-      "best_pick": {
-        "selection": "Tammara Thibeault",
-        "type": "Victoire domicile",
-        "odds": 1.03,
-        "market_probability_pct": 86.2,
-        "confidence_score_pct": 79.1,
-        "news_net_signal": -4.0,
-        "news_nb_articles": 3,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "1xBet",
-            "odds": 1.04
-          },
-          {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.03
-          },
-          {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "BetAnything",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "PMU (FR)",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "Pinnacle",
-            "odds": 1.02
-          }
-        ],
-        "max_bookmaker": "1xBet",
-        "max_odds": 1.04,
-        "min_bookmaker": "BetOnline.ag",
-        "min_odds": 1.02,
-        "max_ties": [
-          "1xBet"
-        ],
-        "min_ties": [
-          "BetOnline.ag",
-          "BetAnything",
-          "PMU (FR)",
-          "Pinnacle"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Tammara Thibeault",
-          "type": "Victoire domicile",
-          "odds": 1.03,
-          "market_probability_pct": 86.2,
-          "confidence_score_pct": 79.1,
-          "news_net_signal": -4.0,
-          "news_nb_articles": 3,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.04
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.03
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "PMU (FR)",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.02
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 1.04,
-          "min_bookmaker": "BetOnline.ag",
-          "min_odds": 1.02,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "BetOnline.ag",
-            "BetAnything",
-            "PMU (FR)",
-            "Pinnacle"
-          ]
-        },
-        {
-          "selection": "Melinda Watpool",
-          "type": "Victoire extérieur",
-          "odds": 10.62,
-          "market_probability_pct": 8.3,
-          "confidence_score_pct": 3.2,
-          "news_net_signal": -5.0,
-          "news_nb_articles": 2,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 16.61
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 15.0
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 9.9
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 8.8
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 7.0
-            },
-            {
-              "bookmaker": "PMU (FR)",
-              "odds": 6.4
-            }
-          ],
-          "max_bookmaker": "Pinnacle",
-          "max_odds": 16.61,
-          "min_bookmaker": "PMU (FR)",
-          "min_odds": 6.4,
-          "max_ties": [
-            "Pinnacle"
-          ],
-          "min_ties": [
-            "PMU (FR)"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 16.0,
-          "market_probability_pct": 5.5,
-          "confidence_score_pct": 5.3,
-          "news_net_signal": 0,
-          "news_nb_articles": 5,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 19.0
-            },
-            {
-              "bookmaker": "PMU (FR)",
-              "odds": 13.0
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 19.0,
-          "min_bookmaker": "PMU (FR)",
-          "min_odds": 13.0,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "PMU (FR)"
-          ]
-        }
-      ],
-      "h2h_favorite": "Tammara Thibeault",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "0c7a5849bfa03ae08969dbfa2891de78",
-      "match": "Mizuki Hiruta vs Stephanie Silva",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Mizuki Hiruta",
-      "away_team": "Stephanie Silva",
-      "commence_time_gmt": "2026-12-24T17:00:00Z",
-      "nb_bookmakers": 5,
-      "best_pick": {
-        "selection": "Mizuki Hiruta",
-        "type": "Victoire domicile",
-        "odds": 1.02,
-        "market_probability_pct": 87.0,
-        "confidence_score_pct": 77.4,
-        "news_net_signal": -5.0,
-        "news_nb_articles": 1,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "1xBet",
-            "odds": 1.04
-          },
-          {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "BetAnything",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "Pinnacle",
-            "odds": 1.02
-          },
-          {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.01
-          }
-        ],
-        "max_bookmaker": "1xBet",
-        "max_odds": 1.04,
-        "min_bookmaker": "Nordic Bet",
-        "min_odds": 1.01,
-        "max_ties": [
-          "1xBet"
-        ],
-        "min_ties": [
-          "Nordic Bet"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Mizuki Hiruta",
-          "type": "Victoire domicile",
-          "odds": 1.02,
-          "market_probability_pct": 87.0,
-          "confidence_score_pct": 77.4,
-          "news_net_signal": -5.0,
-          "news_nb_articles": 1,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.04
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.02
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.01
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 1.04,
-          "min_bookmaker": "Nordic Bet",
-          "min_odds": 1.01,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "Nordic Bet"
-          ]
-        },
-        {
-          "selection": "Stephanie Silva",
-          "type": "Victoire extérieur",
-          "odds": 11.96,
-          "market_probability_pct": 7.5,
-          "confidence_score_pct": 2.4,
-          "news_net_signal": -5.0,
-          "news_nb_articles": 1,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 16.61
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 15.0
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 11.2
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 10.0
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 7.0
-            }
-          ],
-          "max_bookmaker": "Pinnacle",
-          "max_odds": 16.61,
-          "min_bookmaker": "BetAnything",
-          "min_odds": 7.0,
-          "max_ties": [
-            "Pinnacle"
-          ],
-          "min_ties": [
-            "BetAnything"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 16.0,
-          "market_probability_pct": 5.5,
-          "confidence_score_pct": 5.2,
-          "news_net_signal": 0,
-          "news_nb_articles": 2,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 16.0
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 16.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 16.0,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        }
-      ],
-      "h2h_favorite": "Mizuki Hiruta",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
-      "match": "Philadelphia Eagles vs Houston Texans",
-      "sport": "americanfootball_nfl",
-      "country": "americanfootball",
-      "home_team": "Philadelphia Eagles",
-      "away_team": "Houston Texans",
-      "commence_time_gmt": "2026-12-25T01:15:00Z",
-      "nb_bookmakers": 20,
-      "best_pick": {
-        "selection": "Houston Texans",
-        "type": "Victoire extérieur",
-        "odds": 1.29,
-        "market_probability_pct": 74.2,
-        "confidence_score_pct": 74.2,
-        "news_net_signal": 0.0,
-        "news_nb_articles": 1,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "Matchbook",
-            "odds": 1.34
-          },
-          {
-            "bookmaker": "Pinnacle",
-            "odds": 1.33
+            "bookmaker": "Winamax (DE)",
+            "odds": 1.47
           },
           {
             "bookmaker": "Betfair",
-            "odds": 1.33
+            "odds": 1.47
           },
           {
-            "bookmaker": "BetAnything",
-            "odds": 1.31
+            "bookmaker": "Matchbook",
+            "odds": 1.47
           },
           {
-            "bookmaker": "MyBookie.ag",
-            "odds": 1.3
+            "bookmaker": "Pinnacle",
+            "odds": 1.46
           },
           {
-            "bookmaker": "GTbets",
-            "odds": 1.3
-          },
-          {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.3
+            "bookmaker": "Winamax (FR)",
+            "odds": 1.45
           },
           {
             "bookmaker": "Unibet (SE)",
-            "odds": 1.3
+            "odds": 1.44
           },
           {
             "bookmaker": "Unibet (NL)",
-            "odds": 1.3
+            "odds": 1.44
           },
           {
-            "bookmaker": "LeoVegas (SE)",
-            "odds": 1.3
+            "bookmaker": "1xBet",
+            "odds": 1.44
           },
           {
-            "bookmaker": "Coolbet",
-            "odds": 1.29
+            "bookmaker": "GTbets",
+            "odds": 1.44
           },
           {
-            "bookmaker": "Marathon Bet",
-            "odds": 1.29
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.44
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.44
           },
           {
             "bookmaker": "Everygame",
-            "odds": 1.29
-          },
-          {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.28
+            "odds": 1.44
           },
           {
             "bookmaker": "Codere (IT)",
-            "odds": 1.27
+            "odds": 1.43
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.43
           },
           {
             "bookmaker": "Betclic (FR)",
-            "odds": 1.25
+            "odds": 1.42
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.42
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.42
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.42
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.41
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.41
+          },
+          {
+            "bookmaker": "Unibet (FR)",
+            "odds": 1.4
           },
           {
             "bookmaker": "888sport",
-            "odds": 1.25
+            "odds": 1.4
           },
           {
             "bookmaker": "William Hill",
-            "odds": 1.25
+            "odds": 1.4
           },
           {
             "bookmaker": "Tipico",
-            "odds": 1.25
+            "odds": 1.4
           },
           {
             "bookmaker": "PMU (FR)",
-            "odds": 1.22
+            "odds": 1.36
           }
         ],
-        "max_bookmaker": "Matchbook",
-        "max_odds": 1.34,
+        "max_bookmaker": "Winamax (DE)",
+        "max_odds": 1.47,
         "min_bookmaker": "PMU (FR)",
-        "min_odds": 1.22,
+        "min_odds": 1.36,
         "max_ties": [
+          "Winamax (DE)",
+          "Betfair",
           "Matchbook"
         ],
         "min_ties": [
@@ -820,206 +138,635 @@
       },
       "all_candidates": [
         {
-          "selection": "Philadelphia Eagles",
+          "selection": "Boston Celtics",
           "type": "Victoire domicile",
-          "odds": 3.72,
-          "market_probability_pct": 25.8,
-          "confidence_score_pct": 25.8,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 3,
+          "odds": 1.43,
+          "market_probability_pct": 66.8,
+          "confidence_score_pct": 65.6,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
           "news_hype_ratio_pct": 0.0,
           "news_sources": "Google News",
           "odds_detail": [
             {
-              "bookmaker": "888sport",
-              "odds": 4.0
-            },
-            {
-              "bookmaker": "William Hill",
-              "odds": 4.0
-            },
-            {
-              "bookmaker": "Matchbook",
-              "odds": 3.85
+              "bookmaker": "Winamax (DE)",
+              "odds": 1.47
             },
             {
               "bookmaker": "Betfair",
-              "odds": 3.85
+              "odds": 1.47
             },
             {
-              "bookmaker": "Coolbet",
-              "odds": 3.8
-            },
-            {
-              "bookmaker": "Tipico",
-              "odds": 3.8
-            },
-            {
-              "bookmaker": "Unibet (SE)",
-              "odds": 3.75
-            },
-            {
-              "bookmaker": "Unibet (NL)",
-              "odds": 3.75
-            },
-            {
-              "bookmaker": "Everygame",
-              "odds": 3.75
-            },
-            {
-              "bookmaker": "MyBookie.ag",
-              "odds": 3.71
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 3.7
-            },
-            {
-              "bookmaker": "LeoVegas (SE)",
-              "odds": 3.7
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 3.67
-            },
-            {
-              "bookmaker": "GTbets",
-              "odds": 3.65
-            },
-            {
-              "bookmaker": "Marathon Bet",
-              "odds": 3.65
-            },
-            {
-              "bookmaker": "Codere (IT)",
-              "odds": 3.65
+              "bookmaker": "Matchbook",
+              "odds": 1.47
             },
             {
               "bookmaker": "Pinnacle",
-              "odds": 3.57
+              "odds": 1.46
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 1.45
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.44
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.44
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 1.44
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.44
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.44
             },
             {
               "bookmaker": "BetAnything",
-              "odds": 3.55
+              "odds": 1.44
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.44
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.43
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.43
             },
             {
               "bookmaker": "Betclic (FR)",
-              "odds": 3.5
+              "odds": 1.42
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.42
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.42
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.42
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.41
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.41
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 1.4
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.4
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.4
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.4
             },
             {
               "bookmaker": "PMU (FR)",
-              "odds": 3.45
+              "odds": 1.36
             }
           ],
-          "max_bookmaker": "888sport",
-          "max_odds": 4.0,
+          "max_bookmaker": "Winamax (DE)",
+          "max_odds": 1.47,
           "min_bookmaker": "PMU (FR)",
-          "min_odds": 3.45,
+          "min_odds": 1.36,
           "max_ties": [
-            "888sport",
-            "William Hill"
+            "Winamax (DE)",
+            "Betfair",
+            "Matchbook"
           ],
           "min_ties": [
             "PMU (FR)"
           ]
         },
         {
-          "selection": "Houston Texans",
+          "selection": "Miami Heat",
           "type": "Victoire extérieur",
-          "odds": 1.29,
-          "market_probability_pct": 74.2,
-          "confidence_score_pct": 74.2,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 1,
+          "odds": 2.87,
+          "market_probability_pct": 33.2,
+          "confidence_score_pct": 32.0,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
           "news_hype_ratio_pct": 0.0,
           "news_sources": "Google News",
           "odds_detail": [
             {
-              "bookmaker": "Matchbook",
-              "odds": 1.34
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.33
-            },
-            {
               "bookmaker": "Betfair",
-              "odds": 1.33
+              "odds": 3.05
             },
             {
-              "bookmaker": "BetAnything",
-              "odds": 1.31
-            },
-            {
-              "bookmaker": "MyBookie.ag",
-              "odds": 1.3
-            },
-            {
-              "bookmaker": "GTbets",
-              "odds": 1.3
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.3
+              "bookmaker": "Matchbook",
+              "odds": 3.05
             },
             {
               "bookmaker": "Unibet (SE)",
-              "odds": 1.3
+              "odds": 2.95
             },
             {
               "bookmaker": "Unibet (NL)",
-              "odds": 1.3
-            },
-            {
-              "bookmaker": "LeoVegas (SE)",
-              "odds": 1.3
+              "odds": 2.95
             },
             {
               "bookmaker": "Coolbet",
-              "odds": 1.29
+              "odds": 2.95
             },
             {
-              "bookmaker": "Marathon Bet",
-              "odds": 1.29
+              "bookmaker": "1xBet",
+              "odds": 2.94
             },
             {
-              "bookmaker": "Everygame",
-              "odds": 1.29
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.28
-            },
-            {
-              "bookmaker": "Codere (IT)",
-              "odds": 1.27
-            },
-            {
-              "bookmaker": "Betclic (FR)",
-              "odds": 1.25
+              "bookmaker": "Pinnacle",
+              "odds": 2.93
             },
             {
               "bookmaker": "888sport",
-              "odds": 1.25
+              "odds": 2.9
             },
             {
               "bookmaker": "William Hill",
-              "odds": 1.25
+              "odds": 2.9
             },
             {
               "bookmaker": "Tipico",
-              "odds": 1.25
+              "odds": 2.9
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.89
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.89
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.88
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.84
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 2.8
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.77
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.77
             },
             {
               "bookmaker": "PMU (FR)",
-              "odds": 1.22
+              "odds": 2.75
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 2.75
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 2.7
             }
           ],
-          "max_bookmaker": "Matchbook",
-          "max_odds": 1.34,
-          "min_bookmaker": "PMU (FR)",
-          "min_odds": 1.22,
+          "max_bookmaker": "Betfair",
+          "max_odds": 3.05,
+          "min_bookmaker": "Unibet (FR)",
+          "min_odds": 2.7,
           "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "Unibet (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "Boston Celtics",
+      "h2h_nb_matches": 0,
+      "h2h_summary": ""
+    },
+    {
+      "event_id": "85a2379bc49135f2759709e55af0c4c6",
+      "match": "Golden State Warriors vs Denver Nuggets",
+      "sport": "basketball_nba",
+      "country": "basketball",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "commence_time_gmt": "2026-12-26T03:30:00Z",
+      "nb_bookmakers": 25,
+      "best_pick": {
+        "selection": "Denver Nuggets",
+        "type": "Victoire extérieur",
+        "odds": 1.5,
+        "market_probability_pct": 63.9,
+        "confidence_score_pct": 63.9,
+        "news_net_signal": 0.0,
+        "news_nb_articles": 5,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "Betfair",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Matchbook",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Winamax (DE)",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Winamax (FR)",
+            "odds": 1.49
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.49
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.48
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 1.47
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.47
+          },
+          {
+            "bookmaker": "1xBet",
+            "odds": 1.46
+          },
+          {
+            "bookmaker": "Unibet (FR)",
+            "odds": 1.46
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.45
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 1.41
+          }
+        ],
+        "max_bookmaker": "Betfair",
+        "max_odds": 1.56,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 1.41,
+        "max_ties": [
+          "Betfair",
+          "Matchbook"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "Golden State Warriors",
+          "type": "Victoire domicile",
+          "odds": 2.65,
+          "market_probability_pct": 36.1,
+          "confidence_score_pct": 32.5,
+          "news_net_signal": -3.6,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "1xBet",
+              "odds": 2.83
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.76
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.75
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.75
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.74
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.67
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 2.67
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.64
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.57
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.53
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.53
+            }
+          ],
+          "max_bookmaker": "1xBet",
+          "max_odds": 2.83,
+          "min_bookmaker": "Nordic Bet",
+          "min_odds": 2.53,
+          "max_ties": [
+            "1xBet"
+          ],
+          "min_ties": [
+            "Nordic Bet",
+            "Betsson"
+          ]
+        },
+        {
+          "selection": "Denver Nuggets",
+          "type": "Victoire extérieur",
+          "odds": 1.5,
+          "market_probability_pct": 63.9,
+          "confidence_score_pct": 63.9,
+          "news_net_signal": 0.0,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 1.49
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.49
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.48
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.47
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.47
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 1.46
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 1.46
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.45
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.41
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 1.56,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 1.41,
+          "max_ties": [
+            "Betfair",
             "Matchbook"
           ],
           "min_ties": [
@@ -1027,587 +774,121 @@
           ]
         }
       ],
-      "h2h_favorite": "Houston Texans",
+      "h2h_favorite": "Denver Nuggets",
       "h2h_nb_matches": 0,
       "h2h_summary": ""
     },
     {
-      "event_id": "f936d6badb2acc41a68bcf6d4065ecb5",
-      "match": "Alistair Overeem vs Errol Zimmerman",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Alistair Overeem",
-      "away_team": "Errol Zimmerman",
-      "commence_time_gmt": "2026-12-24T20:30:00Z",
-      "nb_bookmakers": 5,
+      "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+      "match": "Seattle Seahawks vs Los Angeles Rams",
+      "sport": "americanfootball_nfl",
+      "country": "americanfootball",
+      "home_team": "Seattle Seahawks",
+      "away_team": "Los Angeles Rams",
+      "commence_time_gmt": "2026-12-26T01:15:00Z",
+      "nb_bookmakers": 21,
       "best_pick": {
-        "selection": "Alistair Overeem",
+        "selection": "Seattle Seahawks",
         "type": "Victoire domicile",
-        "odds": 1.3,
-        "market_probability_pct": 69.6,
-        "confidence_score_pct": 65.7,
+        "odds": 1.51,
+        "market_probability_pct": 63.5,
+        "confidence_score_pct": 63.5,
         "news_net_signal": 0.0,
-        "news_nb_articles": 1,
+        "news_nb_articles": 7,
         "news_hype_ratio_pct": 0.0,
-        "news_sources": "Google News",
+        "news_sources": "BBC Sport - American Football, Google News",
         "odds_detail": [
           {
-            "bookmaker": "Pinnacle",
-            "odds": 1.33
+            "bookmaker": "Matchbook",
+            "odds": 1.55
           },
           {
             "bookmaker": "Betfair",
-            "odds": 1.33
+            "odds": 1.55
           },
           {
-            "bookmaker": "1xBet",
-            "odds": 1.28
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.53
           },
           {
             "bookmaker": "BetAnything",
-            "odds": 1.28
+            "odds": 1.53
           },
           {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.27
-          }
-        ],
-        "max_bookmaker": "Pinnacle",
-        "max_odds": 1.33,
-        "min_bookmaker": "BetOnline.ag",
-        "min_odds": 1.27,
-        "max_ties": [
-          "Pinnacle",
-          "Betfair"
-        ],
-        "min_ties": [
-          "BetOnline.ag"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Alistair Overeem",
-          "type": "Victoire domicile",
-          "odds": 1.3,
-          "market_probability_pct": 69.6,
-          "confidence_score_pct": 65.7,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 1,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.33
-            },
-            {
-              "bookmaker": "Betfair",
-              "odds": 1.33
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.28
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 1.28
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.27
-            }
-          ],
-          "max_bookmaker": "Pinnacle",
-          "max_odds": 1.33,
-          "min_bookmaker": "BetOnline.ag",
-          "min_odds": 1.27,
-          "max_ties": [
-            "Pinnacle",
-            "Betfair"
-          ],
-          "min_ties": [
-            "BetOnline.ag"
-          ]
-        },
-        {
-          "selection": "Errol Zimmerman",
-          "type": "Victoire extérieur",
-          "odds": 3.77,
-          "market_probability_pct": 24.0,
-          "confidence_score_pct": 22.6,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 1,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 4.39
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 3.96
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 3.58
-            },
-            {
-              "bookmaker": "Betfair",
-              "odds": 3.5
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 3.4
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 4.39,
-          "min_bookmaker": "BetAnything",
-          "min_odds": 3.4,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "BetAnything"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 14.0,
-          "market_probability_pct": 6.4,
-          "confidence_score_pct": 6.0,
-          "news_net_signal": 0,
-          "news_nb_articles": 2,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 15.0
-            },
-            {
-              "bookmaker": "Betfair",
-              "odds": 13.0
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 15.0,
-          "min_bookmaker": "Betfair",
-          "min_odds": 13.0,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "Betfair"
-          ]
-        }
-      ],
-      "h2h_favorite": "Alistair Overeem",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "e460f741f31840e1c165fe21271207af",
-      "match": "Yokasta Valle vs Brook Sibrian",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Yokasta Valle",
-      "away_team": "Brook Sibrian",
-      "commence_time_gmt": "2026-12-24T15:45:00Z",
-      "nb_bookmakers": 4,
-      "best_pick": {
-        "selection": "Yokasta Valle",
-        "type": "Victoire domicile",
-        "odds": 1.18,
-        "market_probability_pct": 75.8,
-        "confidence_score_pct": 65.5,
-        "news_net_signal": -5.0,
-        "news_nb_articles": 1,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "Pinnacle",
-            "odds": 1.23
+            "bookmaker": "Everygame",
+            "odds": 1.53
           },
           {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.19
+            "bookmaker": "Marathon Bet",
+            "odds": 1.52
           },
           {
-            "bookmaker": "1xBet",
-            "odds": 1.17
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.51
           },
           {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.13
-          }
-        ],
-        "max_bookmaker": "Pinnacle",
-        "max_odds": 1.23,
-        "min_bookmaker": "Nordic Bet",
-        "min_odds": 1.13,
-        "max_ties": [
-          "Pinnacle"
-        ],
-        "min_ties": [
-          "Nordic Bet"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Yokasta Valle",
-          "type": "Victoire domicile",
-          "odds": 1.18,
-          "market_probability_pct": 75.8,
-          "confidence_score_pct": 65.5,
-          "news_net_signal": -5.0,
-          "news_nb_articles": 1,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.23
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.19
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.17
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.13
-            }
-          ],
-          "max_bookmaker": "Pinnacle",
-          "max_odds": 1.23,
-          "min_bookmaker": "Nordic Bet",
-          "min_odds": 1.13,
-          "max_ties": [
-            "Pinnacle"
-          ],
-          "min_ties": [
-            "Nordic Bet"
-          ]
-        },
-        {
-          "selection": "Brook Sibrian",
-          "type": "Victoire extérieur",
-          "odds": 4.91,
-          "market_probability_pct": 18.2,
-          "confidence_score_pct": 14.1,
-          "news_net_signal": -3.0,
-          "news_nb_articles": 2,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 5.61
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 5.0
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 4.55
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 4.48
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 5.61,
-          "min_bookmaker": "Pinnacle",
-          "min_odds": 4.48,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "Pinnacle"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 15.0,
-          "market_probability_pct": 6.0,
-          "confidence_score_pct": 5.5,
-          "news_net_signal": 0,
-          "news_nb_articles": 3,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "1xBet",
-              "odds": 15.0
-            }
-          ],
-          "max_bookmaker": "1xBet",
-          "max_odds": 15.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 15.0,
-          "max_ties": [
-            "1xBet"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        }
-      ],
-      "h2h_favorite": "Yokasta Valle",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "b9f92763c9ba2ddd9404c647fb25513c",
-      "match": "Jake Paul vs Cédric Doumbé",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Jake Paul",
-      "away_team": "Cédric Doumbé",
-      "commence_time_gmt": "2026-12-24T21:40:00Z",
-      "nb_bookmakers": 6,
-      "best_pick": {
-        "selection": "Jake Paul",
-        "type": "Victoire domicile",
-        "odds": 1.38,
-        "market_probability_pct": 67.4,
-        "confidence_score_pct": 64.9,
-        "news_net_signal": 0.0,
-        "news_nb_articles": 6,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "BBC Sport - Boxing, Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "Nordic Bet",
-            "odds": 1.42
+            "bookmaker": "GTbets",
+            "odds": 1.51
           },
           {
-            "bookmaker": "Betfair",
-            "odds": 1.41
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.51
           },
           {
-            "bookmaker": "1xBet",
-            "odds": 1.39
+            "bookmaker": "888sport",
+            "odds": 1.5
           },
           {
-            "bookmaker": "Pinnacle",
-            "odds": 1.36
+            "bookmaker": "William Hill",
+            "odds": 1.5
           },
           {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.35
+            "bookmaker": "Coolbet",
+            "odds": 1.5
           },
           {
-            "bookmaker": "BetAnything",
-            "odds": 1.34
-          }
-        ],
-        "max_bookmaker": "Nordic Bet",
-        "max_odds": 1.42,
-        "min_bookmaker": "BetAnything",
-        "min_odds": 1.34,
-        "max_ties": [
-          "Nordic Bet"
-        ],
-        "min_ties": [
-          "BetAnything"
-        ]
-      },
-      "all_candidates": [
-        {
-          "selection": "Jake Paul",
-          "type": "Victoire domicile",
-          "odds": 1.38,
-          "market_probability_pct": 67.4,
-          "confidence_score_pct": 64.9,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 6,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "BBC Sport - Boxing, Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 1.42
-            },
-            {
-              "bookmaker": "Betfair",
-              "odds": 1.41
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 1.39
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 1.36
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.35
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 1.34
-            }
-          ],
-          "max_bookmaker": "Nordic Bet",
-          "max_odds": 1.42,
-          "min_bookmaker": "BetAnything",
-          "min_odds": 1.34,
-          "max_ties": [
-            "Nordic Bet"
-          ],
-          "min_ties": [
-            "BetAnything"
-          ]
-        },
-        {
-          "selection": "Cédric Doumbé",
-          "type": "Victoire extérieur",
-          "odds": 3.29,
-          "market_probability_pct": 28.3,
-          "confidence_score_pct": 27.2,
-          "news_net_signal": 0.0,
-          "news_nb_articles": 3,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Betfair",
-              "odds": 3.8
-            },
-            {
-              "bookmaker": "Pinnacle",
-              "odds": 3.55
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 3.34
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 3.2
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 3.18
-            },
-            {
-              "bookmaker": "Nordic Bet",
-              "odds": 2.65
-            }
-          ],
-          "max_bookmaker": "Betfair",
-          "max_odds": 3.8,
-          "min_bookmaker": "Nordic Bet",
-          "min_odds": 2.65,
-          "max_ties": [
-            "Betfair"
-          ],
-          "min_ties": [
-            "Nordic Bet"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 21.5,
-          "market_probability_pct": 4.4,
-          "confidence_score_pct": 4.2,
-          "news_net_signal": 0,
-          "news_nb_articles": 9,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "BBC Sport - Boxing, Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Betfair",
-              "odds": 28.0
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 15.0
-            }
-          ],
-          "max_bookmaker": "Betfair",
-          "max_odds": 28.0,
-          "min_bookmaker": "1xBet",
-          "min_odds": 15.0,
-          "max_ties": [
-            "Betfair"
-          ],
-          "min_ties": [
-            "1xBet"
-          ]
-        }
-      ],
-      "h2h_favorite": "Jake Paul",
-      "h2h_nb_matches": 0,
-      "h2h_summary": ""
-    },
-    {
-      "event_id": "8e2c8bc9dbc6a4f3e541613cd8826d09",
-      "match": "Chantelle Cameron vs Mikaela Mayer",
-      "sport": "boxing_boxing",
-      "country": "boxing",
-      "home_team": "Chantelle Cameron",
-      "away_team": "Mikaela Mayer",
-      "commence_time_gmt": "2026-12-24T21:00:00Z",
-      "nb_bookmakers": 7,
-      "best_pick": {
-        "selection": "Chantelle Cameron",
-        "type": "Victoire domicile",
-        "odds": 1.45,
-        "market_probability_pct": 62.3,
-        "confidence_score_pct": 61.1,
-        "news_net_signal": 0.0,
-        "news_nb_articles": 2,
-        "news_hype_ratio_pct": 0.0,
-        "news_sources": "BBC Sport - Boxing, Google News",
-        "odds_detail": [
-          {
-            "bookmaker": "Betfair",
-            "odds": 1.57
-          },
-          {
-            "bookmaker": "Pinnacle",
+            "bookmaker": "Codere (IT)",
             "odds": 1.49
           },
           {
-            "bookmaker": "1xBet",
-            "odds": 1.45
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.48
           },
           {
-            "bookmaker": "BetOnline.ag",
-            "odds": 1.44
-          },
-          {
-            "bookmaker": "BetAnything",
-            "odds": 1.44
+            "bookmaker": "Betsson",
+            "odds": 1.48
           },
           {
             "bookmaker": "Nordic Bet",
-            "odds": 1.39
+            "odds": 1.48
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.47
           },
           {
             "bookmaker": "PMU (FR)",
-            "odds": 1.35
+            "odds": 1.42
           }
         ],
-        "max_bookmaker": "Betfair",
-        "max_odds": 1.57,
+        "max_bookmaker": "Matchbook",
+        "max_odds": 1.55,
         "min_bookmaker": "PMU (FR)",
-        "min_odds": 1.35,
+        "min_odds": 1.42,
         "max_ties": [
+          "Matchbook",
           "Betfair"
         ],
         "min_ties": [
@@ -1616,50 +897,107 @@
       },
       "all_candidates": [
         {
-          "selection": "Chantelle Cameron",
+          "selection": "Seattle Seahawks",
           "type": "Victoire domicile",
-          "odds": 1.45,
-          "market_probability_pct": 62.3,
-          "confidence_score_pct": 61.1,
+          "odds": 1.51,
+          "market_probability_pct": 63.5,
+          "confidence_score_pct": 63.5,
           "news_net_signal": 0.0,
-          "news_nb_articles": 2,
+          "news_nb_articles": 7,
           "news_hype_ratio_pct": 0.0,
-          "news_sources": "BBC Sport - Boxing, Google News",
+          "news_sources": "BBC Sport - American Football, Google News",
           "odds_detail": [
             {
+              "bookmaker": "Matchbook",
+              "odds": 1.55
+            },
+            {
               "bookmaker": "Betfair",
-              "odds": 1.57
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.53
             },
             {
               "bookmaker": "Pinnacle",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Codere (IT)",
               "odds": 1.49
             },
             {
-              "bookmaker": "1xBet",
-              "odds": 1.45
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.48
             },
             {
-              "bookmaker": "BetOnline.ag",
-              "odds": 1.44
-            },
-            {
-              "bookmaker": "BetAnything",
-              "odds": 1.44
+              "bookmaker": "Betsson",
+              "odds": 1.48
             },
             {
               "bookmaker": "Nordic Bet",
-              "odds": 1.39
+              "odds": 1.48
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.47
             },
             {
               "bookmaker": "PMU (FR)",
-              "odds": 1.35
+              "odds": 1.42
             }
           ],
-          "max_bookmaker": "Betfair",
-          "max_odds": 1.57,
+          "max_bookmaker": "Matchbook",
+          "max_odds": 1.55,
           "min_bookmaker": "PMU (FR)",
-          "min_odds": 1.35,
+          "min_odds": 1.42,
           "max_ties": [
+            "Matchbook",
             "Betfair"
           ],
           "min_ties": [
@@ -1667,85 +1005,107 @@
           ]
         },
         {
-          "selection": "Mikaela Mayer",
+          "selection": "Los Angeles Rams",
           "type": "Victoire extérieur",
-          "odds": 2.83,
-          "market_probability_pct": 31.9,
-          "confidence_score_pct": 31.3,
+          "odds": 2.63,
+          "market_probability_pct": 36.5,
+          "confidence_score_pct": 36.5,
           "news_net_signal": 0.0,
-          "news_nb_articles": 2,
+          "news_nb_articles": 5,
           "news_hype_ratio_pct": 0.0,
-          "news_sources": "BBC Sport - Boxing, Google News",
+          "news_sources": "Google News",
           "odds_detail": [
             {
+              "bookmaker": "Matchbook",
+              "odds": 2.78
+            },
+            {
               "bookmaker": "Betfair",
-              "odds": 2.98
+              "odds": 2.78
             },
             {
-              "bookmaker": "1xBet",
-              "odds": 2.96
-            },
-            {
-              "bookmaker": "BetOnline.ag",
-              "odds": 2.89
+              "bookmaker": "Coolbet",
+              "odds": 2.7
             },
             {
               "bookmaker": "Pinnacle",
-              "odds": 2.79
+              "odds": 2.67
             },
             {
-              "bookmaker": "BetAnything",
-              "odds": 2.75
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.65
             },
             {
               "bookmaker": "Nordic Bet",
-              "odds": 2.72
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.5
             },
             {
               "bookmaker": "PMU (FR)",
-              "odds": 2.7
+              "odds": 2.45
             }
           ],
-          "max_bookmaker": "Betfair",
-          "max_odds": 2.98,
+          "max_bookmaker": "Matchbook",
+          "max_odds": 2.78,
           "min_bookmaker": "PMU (FR)",
-          "min_odds": 2.7,
+          "min_odds": 2.45,
           "max_ties": [
-            "Betfair"
-          ],
-          "min_ties": [
-            "PMU (FR)"
-          ]
-        },
-        {
-          "selection": "Match nul",
-          "type": "Nul",
-          "odds": 15.73,
-          "market_probability_pct": 5.8,
-          "confidence_score_pct": 5.7,
-          "news_net_signal": 0,
-          "news_nb_articles": 4,
-          "news_hype_ratio_pct": 0.0,
-          "news_sources": "BBC Sport - Boxing, Google News",
-          "odds_detail": [
-            {
-              "bookmaker": "Betfair",
-              "odds": 22.0
-            },
-            {
-              "bookmaker": "1xBet",
-              "odds": 13.7
-            },
-            {
-              "bookmaker": "PMU (FR)",
-              "odds": 11.5
-            }
-          ],
-          "max_bookmaker": "Betfair",
-          "max_odds": 22.0,
-          "min_bookmaker": "PMU (FR)",
-          "min_odds": 11.5,
-          "max_ties": [
+            "Matchbook",
             "Betfair"
           ],
           "min_ties": [
@@ -1753,7 +1113,2364 @@
           ]
         }
       ],
-      "h2h_favorite": "Chantelle Cameron",
+      "h2h_favorite": "Seattle Seahawks",
+      "h2h_nb_matches": 0,
+      "h2h_summary": ""
+    },
+    {
+      "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "match": "New York Knicks vs San Antonio Spurs",
+      "sport": "basketball_nba",
+      "country": "basketball",
+      "home_team": "New York Knicks",
+      "away_team": "San Antonio Spurs",
+      "commence_time_gmt": "2026-12-25T17:00:00Z",
+      "nb_bookmakers": 25,
+      "best_pick": {
+        "selection": "San Antonio Spurs",
+        "type": "Victoire extérieur",
+        "odds": 1.48,
+        "market_probability_pct": 64.6,
+        "confidence_score_pct": 63.3,
+        "news_net_signal": -1.2,
+        "news_nb_articles": 5,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "1xBet",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Betfair",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "Matchbook",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "Winamax (DE)",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.49
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.49
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.49
+          },
+          {
+            "bookmaker": "Unibet (FR)",
+            "odds": 1.48
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.48
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.48
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.47
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.47
+          },
+          {
+            "bookmaker": "Winamax (FR)",
+            "odds": 1.47
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.47
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.46
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.45
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 1.45
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.43
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 1.38
+          }
+        ],
+        "max_bookmaker": "1xBet",
+        "max_odds": 1.53,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 1.38,
+        "max_ties": [
+          "1xBet",
+          "888sport",
+          "William Hill"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "New York Knicks",
+          "type": "Victoire domicile",
+          "odds": 2.7,
+          "market_probability_pct": 35.4,
+          "confidence_score_pct": 34.3,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.92
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.92
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.85
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.83
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.81
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.8
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.8
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.75
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 2.62
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.58
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.58
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.57
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.5
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 2.92,
+          "min_bookmaker": "888sport",
+          "min_odds": 2.5,
+          "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "888sport",
+            "William Hill"
+          ]
+        },
+        {
+          "selection": "San Antonio Spurs",
+          "type": "Victoire extérieur",
+          "odds": 1.48,
+          "market_probability_pct": 64.6,
+          "confidence_score_pct": 63.3,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "1xBet",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.49
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.49
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.49
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 1.48
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.48
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.48
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.47
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.47
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 1.47
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.47
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.46
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.45
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.45
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.43
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.38
+            }
+          ],
+          "max_bookmaker": "1xBet",
+          "max_odds": 1.53,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 1.38,
+          "max_ties": [
+            "1xBet",
+            "888sport",
+            "William Hill"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "San Antonio Spurs",
+      "h2h_nb_matches": 3,
+      "h2h_summary": "PPG"
+    },
+    {
+      "event_id": "2828c07018dfafbe96aba205809cc7ac",
+      "match": "Chicago Bears vs Green Bay Packers",
+      "sport": "americanfootball_nfl",
+      "country": "americanfootball",
+      "home_team": "Chicago Bears",
+      "away_team": "Green Bay Packers",
+      "commence_time_gmt": "2026-12-25T18:00:00Z",
+      "nb_bookmakers": 21,
+      "best_pick": {
+        "selection": "Chicago Bears",
+        "type": "Victoire domicile",
+        "odds": 1.54,
+        "market_probability_pct": 62.4,
+        "confidence_score_pct": 61.4,
+        "news_net_signal": 0.0,
+        "news_nb_articles": 5,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "Matchbook",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "Betfair",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 1.43
+          }
+        ],
+        "max_bookmaker": "Matchbook",
+        "max_odds": 1.57,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 1.43,
+        "max_ties": [
+          "Matchbook",
+          "Betfair"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "Chicago Bears",
+          "type": "Victoire domicile",
+          "odds": 1.54,
+          "market_probability_pct": 62.4,
+          "confidence_score_pct": 61.4,
+          "news_net_signal": 0.0,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Matchbook",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.43
+            }
+          ],
+          "max_bookmaker": "Matchbook",
+          "max_odds": 1.57,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 1.43,
+          "max_ties": [
+            "Matchbook",
+            "Betfair"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        },
+        {
+          "selection": "Green Bay Packers",
+          "type": "Victoire extérieur",
+          "odds": 2.56,
+          "market_probability_pct": 37.6,
+          "confidence_score_pct": 38.6,
+          "news_net_signal": 0.0,
+          "news_nb_articles": 6,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "BBC Sport - American Football, Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.74
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.72
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.69
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 2.58
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.54
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.53
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.53
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.4
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 2.4
+            }
+          ],
+          "max_bookmaker": "Matchbook",
+          "max_odds": 2.74,
+          "min_bookmaker": "Betclic (FR)",
+          "min_odds": 2.4,
+          "max_ties": [
+            "Matchbook"
+          ],
+          "min_ties": [
+            "Betclic (FR)",
+            "PMU (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "Chicago Bears",
+      "h2h_nb_matches": 1,
+      "h2h_summary": "P"
+    },
+    {
+      "event_id": "126f27c71e8130ef87de0d137e833d9b",
+      "match": "Denver Broncos vs Buffalo Bills",
+      "sport": "americanfootball_nfl",
+      "country": "americanfootball",
+      "home_team": "Denver Broncos",
+      "away_team": "Buffalo Bills",
+      "commence_time_gmt": "2026-12-25T21:30:00Z",
+      "nb_bookmakers": 21,
+      "best_pick": {
+        "selection": "Buffalo Bills",
+        "type": "Victoire extérieur",
+        "odds": 1.56,
+        "market_probability_pct": 61.3,
+        "confidence_score_pct": 61.3,
+        "news_net_signal": 0.0,
+        "news_nb_articles": 7,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "BBC Sport - American Football, Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "Matchbook",
+            "odds": 1.6
+          },
+          {
+            "bookmaker": "Betfair",
+            "odds": 1.6
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 1.59
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.58
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.57
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 1.47
+          }
+        ],
+        "max_bookmaker": "Matchbook",
+        "max_odds": 1.6,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 1.47,
+        "max_ties": [
+          "Matchbook",
+          "Betfair"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "Denver Broncos",
+          "type": "Victoire domicile",
+          "odds": 2.47,
+          "market_probability_pct": 38.7,
+          "confidence_score_pct": 38.7,
+          "news_net_signal": 0.0,
+          "news_nb_articles": 7,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "BBC Sport - American Football, Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.62
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.62
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.53
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 2.53
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.51
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.49
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.48
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 2.48
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.42
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.38
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.38
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.35
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 2.32
+            }
+          ],
+          "max_bookmaker": "Matchbook",
+          "max_odds": 2.62,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 2.32,
+          "max_ties": [
+            "Matchbook",
+            "Betfair"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        },
+        {
+          "selection": "Buffalo Bills",
+          "type": "Victoire extérieur",
+          "odds": 1.56,
+          "market_probability_pct": 61.3,
+          "confidence_score_pct": 61.3,
+          "news_net_signal": 0.0,
+          "news_nb_articles": 7,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "BBC Sport - American Football, Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Matchbook",
+              "odds": 1.6
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 1.6
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.59
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.58
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.57
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.47
+            }
+          ],
+          "max_bookmaker": "Matchbook",
+          "max_odds": 1.6,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 1.47,
+          "max_ties": [
+            "Matchbook",
+            "Betfair"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "Buffalo Bills",
+      "h2h_nb_matches": 0,
+      "h2h_summary": ""
+    },
+    {
+      "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "sport": "basketball_nba",
+      "country": "basketball",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "commence_time_gmt": "2026-12-26T01:00:00Z",
+      "nb_bookmakers": 25,
+      "best_pick": {
+        "selection": "Minnesota Timberwolves",
+        "type": "Victoire domicile",
+        "odds": 1.53,
+        "market_probability_pct": 62.5,
+        "confidence_score_pct": 61.3,
+        "news_net_signal": -1.2,
+        "news_nb_articles": 5,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "Betfair",
+            "odds": 1.58
+          },
+          {
+            "bookmaker": "Matchbook",
+            "odds": 1.58
+          },
+          {
+            "bookmaker": "Winamax (DE)",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 1.56
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.55
+          },
+          {
+            "bookmaker": "Winamax (FR)",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.54
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 1.53
+          },
+          {
+            "bookmaker": "1xBet",
+            "odds": 1.52
+          },
+          {
+            "bookmaker": "Unibet (FR)",
+            "odds": 1.51
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.5
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.49
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 1.44
+          }
+        ],
+        "max_bookmaker": "Betfair",
+        "max_odds": 1.58,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 1.44,
+        "max_ties": [
+          "Betfair",
+          "Matchbook"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "Minnesota Timberwolves",
+          "type": "Victoire domicile",
+          "odds": 1.53,
+          "market_probability_pct": 62.5,
+          "confidence_score_pct": 61.3,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 1.58
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 1.58
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.56
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.55
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.54
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.53
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 1.52
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 1.51
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.5
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.49
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.44
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 1.58,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 1.44,
+          "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        },
+        {
+          "selection": "Oklahoma City Thunder",
+          "type": "Victoire extérieur",
+          "odds": 2.55,
+          "market_probability_pct": 37.5,
+          "confidence_score_pct": 36.3,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.7
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 2.65
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.6
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 2.58
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.55
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.53
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 2.52
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.5
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.46
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.45
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 2.4
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 2.7,
+          "min_bookmaker": "Unibet (FR)",
+          "min_odds": 2.4,
+          "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "Unibet (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "Minnesota Timberwolves",
+      "h2h_nb_matches": 0,
+      "h2h_summary": ""
+    },
+    {
+      "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "match": "Los Angeles Lakers vs Philadelphia 76ers",
+      "sport": "basketball_nba",
+      "country": "basketball",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Philadelphia 76ers",
+      "commence_time_gmt": "2026-12-25T22:00:00Z",
+      "nb_bookmakers": 25,
+      "best_pick": {
+        "selection": "Philadelphia 76ers",
+        "type": "Victoire extérieur",
+        "odds": 1.88,
+        "market_probability_pct": 50.8,
+        "confidence_score_pct": 48.4,
+        "news_net_signal": -2.4,
+        "news_nb_articles": 5,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "Betfair",
+            "odds": 2.0
+          },
+          {
+            "bookmaker": "Matchbook",
+            "odds": 2.0
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 1.97
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 1.95
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 1.93
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 1.91
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 1.91
+          },
+          {
+            "bookmaker": "1xBet",
+            "odds": 1.88
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 1.88
+          },
+          {
+            "bookmaker": "Winamax (DE)",
+            "odds": 1.88
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 1.88
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 1.88
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 1.87
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 1.87
+          },
+          {
+            "bookmaker": "Unibet (FR)",
+            "odds": 1.86
+          },
+          {
+            "bookmaker": "Winamax (FR)",
+            "odds": 1.86
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 1.86
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 1.85
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 1.85
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 1.85
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 1.85
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 1.85
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 1.85
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 1.81
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 1.75
+          }
+        ],
+        "max_bookmaker": "Betfair",
+        "max_odds": 2.0,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 1.75,
+        "max_ties": [
+          "Betfair",
+          "Matchbook"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "Los Angeles Lakers",
+          "type": "Victoire domicile",
+          "odds": 1.94,
+          "market_probability_pct": 49.2,
+          "confidence_score_pct": 48.0,
+          "news_net_signal": -1.2,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.02
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.02
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 1.98
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 1.98
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 1.98
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.98
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 1.98
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.97
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.96
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.96
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 1.95
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.95
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.95
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.95
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.95
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 1.94
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.93
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.92
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.92
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.92
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.91
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.91
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.89
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.87
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.83
+            }
+          ],
+          "max_bookmaker": "Unibet (SE)",
+          "max_odds": 2.02,
+          "min_bookmaker": "Tipico",
+          "min_odds": 1.83,
+          "max_ties": [
+            "Unibet (SE)",
+            "Unibet (NL)"
+          ],
+          "min_ties": [
+            "Tipico"
+          ]
+        },
+        {
+          "selection": "Philadelphia 76ers",
+          "type": "Victoire extérieur",
+          "odds": 1.88,
+          "market_probability_pct": 50.8,
+          "confidence_score_pct": 48.4,
+          "news_net_signal": -2.4,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.0
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.0
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 1.97
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 1.95
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 1.93
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 1.91
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 1.91
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 1.88
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 1.88
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 1.88
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 1.88
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 1.88
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 1.87
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 1.87
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 1.86
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 1.86
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 1.86
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 1.85
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 1.85
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 1.85
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 1.85
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 1.85
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 1.85
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 1.81
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 1.75
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 2.0,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 1.75,
+          "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "Philadelphia 76ers",
+      "h2h_nb_matches": 0,
+      "h2h_summary": ""
+    },
+    {
+      "event_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "match": "Aston Villa vs Leeds United",
+      "sport": "soccer_epl",
+      "country": "soccer",
+      "home_team": "Aston Villa",
+      "away_team": "Leeds United",
+      "commence_time_gmt": "2026-12-26T12:30:00Z",
+      "nb_bookmakers": 25,
+      "best_pick": {
+        "selection": "Aston Villa",
+        "type": "Victoire domicile",
+        "odds": 2.15,
+        "market_probability_pct": 44.1,
+        "confidence_score_pct": 44.5,
+        "news_net_signal": 0.4,
+        "news_nb_articles": 8,
+        "news_hype_ratio_pct": 0.0,
+        "news_sources": "BBC Sport - Football, Google News",
+        "odds_detail": [
+          {
+            "bookmaker": "Betfair",
+            "odds": 2.26
+          },
+          {
+            "bookmaker": "Matchbook",
+            "odds": 2.26
+          },
+          {
+            "bookmaker": "1xBet",
+            "odds": 2.22
+          },
+          {
+            "bookmaker": "Coolbet",
+            "odds": 2.22
+          },
+          {
+            "bookmaker": "BetOnline.ag",
+            "odds": 2.2
+          },
+          {
+            "bookmaker": "GTbets",
+            "odds": 2.2
+          },
+          {
+            "bookmaker": "BetAnything",
+            "odds": 2.2
+          },
+          {
+            "bookmaker": "Pinnacle",
+            "odds": 2.19
+          },
+          {
+            "bookmaker": "MyBookie.ag",
+            "odds": 2.18
+          },
+          {
+            "bookmaker": "Unibet (NL)",
+            "odds": 2.18
+          },
+          {
+            "bookmaker": "Unibet (SE)",
+            "odds": 2.18
+          },
+          {
+            "bookmaker": "Codere (IT)",
+            "odds": 2.18
+          },
+          {
+            "bookmaker": "Betsson",
+            "odds": 2.17
+          },
+          {
+            "bookmaker": "Marathon Bet",
+            "odds": 2.16
+          },
+          {
+            "bookmaker": "Nordic Bet",
+            "odds": 2.15
+          },
+          {
+            "bookmaker": "LeoVegas (SE)",
+            "odds": 2.14
+          },
+          {
+            "bookmaker": "888sport",
+            "odds": 2.1
+          },
+          {
+            "bookmaker": "William Hill",
+            "odds": 2.1
+          },
+          {
+            "bookmaker": "Betclic (FR)",
+            "odds": 2.1
+          },
+          {
+            "bookmaker": "Tipico",
+            "odds": 2.1
+          },
+          {
+            "bookmaker": "Everygame",
+            "odds": 2.1
+          },
+          {
+            "bookmaker": "Winamax (DE)",
+            "odds": 2.05
+          },
+          {
+            "bookmaker": "Winamax (FR)",
+            "odds": 2.05
+          },
+          {
+            "bookmaker": "Unibet (FR)",
+            "odds": 2.05
+          },
+          {
+            "bookmaker": "PMU (FR)",
+            "odds": 2.02
+          }
+        ],
+        "max_bookmaker": "Betfair",
+        "max_odds": 2.26,
+        "min_bookmaker": "PMU (FR)",
+        "min_odds": 2.02,
+        "max_ties": [
+          "Betfair",
+          "Matchbook"
+        ],
+        "min_ties": [
+          "PMU (FR)"
+        ]
+      },
+      "all_candidates": [
+        {
+          "selection": "Aston Villa",
+          "type": "Victoire domicile",
+          "odds": 2.15,
+          "market_probability_pct": 44.1,
+          "confidence_score_pct": 44.5,
+          "news_net_signal": 0.4,
+          "news_nb_articles": 8,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "BBC Sport - Football, Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 2.26
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 2.26
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 2.22
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 2.22
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 2.2
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 2.2
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 2.2
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 2.19
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 2.18
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 2.18
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 2.18
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 2.18
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 2.17
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 2.16
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 2.15
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 2.14
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 2.1
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 2.1
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 2.1
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 2.1
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 2.1
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 2.05
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 2.05
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 2.05
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 2.02
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 2.26,
+          "min_bookmaker": "PMU (FR)",
+          "min_odds": 2.02,
+          "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "PMU (FR)"
+          ]
+        },
+        {
+          "selection": "Leeds United",
+          "type": "Victoire extérieur",
+          "odds": 3.3,
+          "market_probability_pct": 28.7,
+          "confidence_score_pct": 28.7,
+          "news_net_signal": 0.0,
+          "news_nb_articles": 5,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Betfair",
+              "odds": 3.5
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 3.5
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 3.47
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 3.45
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 3.4
+            },
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 3.4
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 3.4
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 3.39
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 3.38
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 3.38
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 3.38
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 3.3
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 3.3
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 3.29
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 3.25
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 3.25
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 3.25
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 3.25
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 3.22
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 3.2
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 3.2
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 3.1
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 3.1
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 3.05
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 3.05
+            }
+          ],
+          "max_bookmaker": "Betfair",
+          "max_odds": 3.5,
+          "min_bookmaker": "Winamax (FR)",
+          "min_odds": 3.05,
+          "max_ties": [
+            "Betfair",
+            "Matchbook"
+          ],
+          "min_ties": [
+            "Winamax (FR)",
+            "PMU (FR)"
+          ]
+        },
+        {
+          "selection": "Match nul",
+          "type": "Nul",
+          "odds": 3.5,
+          "market_probability_pct": 27.1,
+          "confidence_score_pct": 27.1,
+          "news_net_signal": 0,
+          "news_nb_articles": 13,
+          "news_hype_ratio_pct": 0.0,
+          "news_sources": "BBC Sport - Football, Google News",
+          "odds_detail": [
+            {
+              "bookmaker": "Unibet (NL)",
+              "odds": 3.7
+            },
+            {
+              "bookmaker": "Unibet (SE)",
+              "odds": 3.7
+            },
+            {
+              "bookmaker": "Winamax (DE)",
+              "odds": 3.65
+            },
+            {
+              "bookmaker": "1xBet",
+              "odds": 3.62
+            },
+            {
+              "bookmaker": "Winamax (FR)",
+              "odds": 3.6
+            },
+            {
+              "bookmaker": "Betfair",
+              "odds": 3.6
+            },
+            {
+              "bookmaker": "Matchbook",
+              "odds": 3.6
+            },
+            {
+              "bookmaker": "Pinnacle",
+              "odds": 3.58
+            },
+            {
+              "bookmaker": "Coolbet",
+              "odds": 3.56
+            },
+            {
+              "bookmaker": "LeoVegas (SE)",
+              "odds": 3.55
+            },
+            {
+              "bookmaker": "Marathon Bet",
+              "odds": 3.52
+            },
+            {
+              "bookmaker": "BetOnline.ag",
+              "odds": 3.52
+            },
+            {
+              "bookmaker": "Tipico",
+              "odds": 3.5
+            },
+            {
+              "bookmaker": "BetAnything",
+              "odds": 3.5
+            },
+            {
+              "bookmaker": "Betsson",
+              "odds": 3.48
+            },
+            {
+              "bookmaker": "GTbets",
+              "odds": 3.47
+            },
+            {
+              "bookmaker": "MyBookie.ag",
+              "odds": 3.46
+            },
+            {
+              "bookmaker": "Betclic (FR)",
+              "odds": 3.45
+            },
+            {
+              "bookmaker": "Nordic Bet",
+              "odds": 3.45
+            },
+            {
+              "bookmaker": "Codere (IT)",
+              "odds": 3.45
+            },
+            {
+              "bookmaker": "Everygame",
+              "odds": 3.45
+            },
+            {
+              "bookmaker": "888sport",
+              "odds": 3.3
+            },
+            {
+              "bookmaker": "William Hill",
+              "odds": 3.3
+            },
+            {
+              "bookmaker": "Unibet (FR)",
+              "odds": 3.3
+            },
+            {
+              "bookmaker": "PMU (FR)",
+              "odds": 3.3
+            }
+          ],
+          "max_bookmaker": "Unibet (NL)",
+          "max_odds": 3.7,
+          "min_bookmaker": "888sport",
+          "min_odds": 3.3,
+          "max_ties": [
+            "Unibet (NL)",
+            "Unibet (SE)"
+          ],
+          "min_ties": [
+            "888sport",
+            "William Hill",
+            "Unibet (FR)",
+            "PMU (FR)"
+          ]
+        }
+      ],
+      "h2h_favorite": "Aston Villa",
       "h2h_nb_matches": 0,
       "h2h_summary": ""
     }
