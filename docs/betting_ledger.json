@@ -5283,10 +5283,10 @@
           "odds_used": 1.14,
           "confidence_score_pct": 82.2,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.63,
+          "profit": 0.2,
+          "final_score": "101-120"
         },
         {
           "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
@@ -5300,10 +5300,10 @@
           "odds_used": 1.26,
           "confidence_score_pct": 75.8,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.8,
+          "profit": 0.37,
+          "final_score": "130-95"
         },
         {
           "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -5317,10 +5317,10 @@
           "odds_used": 1.14,
           "confidence_score_pct": 81.0,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.63,
+          "profit": 0.2,
+          "final_score": "101-113"
         },
         {
           "event_id": "73848306120bddb1683f27c1ce84357a",
@@ -5334,10 +5334,10 @@
           "odds_used": 1.13,
           "confidence_score_pct": 84.8,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "lost",
+          "payout": 0.0,
+          "profit": -1.43,
+          "final_score": "104-114"
         },
         {
           "event_id": "1ab2241c43e97bc22420e000a1521e9e",
@@ -5351,10 +5351,10 @@
           "odds_used": 1.28,
           "confidence_score_pct": 73.4,
           "stake": 1.43,
-          "status": "pending",
-          "payout": null,
-          "profit": null,
-          "final_score": null
+          "status": "won",
+          "payout": 1.83,
+          "profit": 0.4,
+          "final_score": "107-121"
         },
         {
           "event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
@@ -5385,6 +5385,84 @@
           "odds_used": 1.24,
           "confidence_score_pct": 76.6,
           "stake": 1.42,
+          "status": "pending",
+          "payout": null,
+          "profit": null,
+          "final_score": null
+        }
+      ],
+      "day_total_staked": 10.0,
+      "day_total_payout": null,
+      "day_profit": null,
+      "settled": false
+    },
+    {
+      "date": "2027-01-02",
+      "budget": 10.0,
+      "bets": [
+        {
+          "event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+          "match": "Arsenal vs Ipswich Town",
+          "sport": "soccer_epl",
+          "home_team": "Arsenal",
+          "away_team": "Ipswich Town",
+          "commence_time_gmt": "2027-01-02T15:00:00Z",
+          "selection": "Arsenal",
+          "type": "Victoire domicile",
+          "odds_used": 1.18,
+          "confidence_score_pct": 82.4,
+          "stake": 2.5,
+          "status": "pending",
+          "payout": null,
+          "profit": null,
+          "final_score": null
+        },
+        {
+          "event_id": "0adfaae378e6b3c226a470a9b771409e",
+          "match": "Liverpool vs Coventry City",
+          "sport": "soccer_epl",
+          "home_team": "Liverpool",
+          "away_team": "Coventry City",
+          "commence_time_gmt": "2027-01-02T15:00:00Z",
+          "selection": "Liverpool",
+          "type": "Victoire domicile",
+          "odds_used": 1.22,
+          "confidence_score_pct": 77.6,
+          "stake": 2.5,
+          "status": "pending",
+          "payout": null,
+          "profit": null,
+          "final_score": null
+        },
+        {
+          "event_id": "4702c08839779282168d2aa43c5574e3",
+          "match": "Espanyol vs Barcelona",
+          "sport": "soccer_spain_la_liga",
+          "home_team": "Espanyol",
+          "away_team": "Barcelona",
+          "commence_time_gmt": "2027-01-02T20:00:00Z",
+          "selection": "Barcelona",
+          "type": "Victoire extérieur",
+          "odds_used": 1.19,
+          "confidence_score_pct": 77.8,
+          "stake": 2.5,
+          "status": "pending",
+          "payout": null,
+          "profit": null,
+          "final_score": null
+        },
+        {
+          "event_id": "c96a3e9e40569b4ed5a546dff131c61d",
+          "match": "Jacksonville Jaguars vs Washington Commanders",
+          "sport": "americanfootball_nfl",
+          "home_team": "Jacksonville Jaguars",
+          "away_team": "Washington Commanders",
+          "commence_time_gmt": "2027-01-02T21:31:00Z",
+          "selection": "Jacksonville Jaguars",
+          "type": "Victoire domicile",
+          "odds_used": 1.32,
+          "confidence_score_pct": 72.3,
+          "stake": 2.5,
           "status": "pending",
           "payout": null,
           "profit": null,
